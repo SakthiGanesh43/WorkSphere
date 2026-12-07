@@ -1,0 +1,21 @@
+{
+  "name": "worksphere",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WorkSphere - Team Task & Work Management System (internal tool)",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22 <23",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "dev": "echo \"dev: not configured yet\"",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "echo \"lint: not configured yet\"",
+    "typecheck": "echo \"typecheck: not configured yet\"",
+    "test": "npm run test --workspaces --if-present"
+  }
+}
