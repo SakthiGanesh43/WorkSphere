@@ -1,0 +1,6 @@
+{
+  "name": "@worksphere/api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Express API (Node 22, Express 5, TypeScript, Prisma)"
+}

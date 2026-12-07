@@ -1,0 +1,6 @@
+{
+  "name": "@worksphere/web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "React + TypeScript + Vite single-page app (MUI + Tailwind CSS)"
+}
